@@ -52,5 +52,3 @@ Phiên bản Python: ghi phiên bản Python thực tế trên máy chạy. Máy
 - period_scan: O(n) cho mỗi khoảng vì phải kiểm tra mọi giao dịch.
 - bounds: O(log n) để tìm hai mốc, không dùng for hoặc while. Lấy lát cắt có thêm O(k), k là số giao dịch được trả về.
 - Khi n gấp đôi, thời gian duyệt cả sổ xấp xỉ gấp đôi nếu số khoảng giữ nguyên. Thời gian tìm hai mốc chỉ tăng rất ít vì log₂(2n) = log₂(n) + 1. Nếu khoảng chứa nhiều giao dịch, thời gian tạo lát cắt còn phụ thuộc k.
-
-Chạy python kiem_tra.py để kiểm tra và thay bảng số đo bằng kết quả thực tế của máy nộp bài.
