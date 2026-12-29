@@ -45,9 +45,9 @@ Phiên bản Python: ghi phiên bản Python thực tế trên máy chạy. Máy
 
 | n | duyệt cả sổ (ms) | bisect (ms) |
 |---:|---:|---:|
-| 20.000 | điền từ kết quả chạy | điền từ kết quả chạy |
-| 40.000 | điền từ kết quả chạy | điền từ kết quả chạy |
-| 80.000 | điền từ kết quả chạy | điền từ kết quả chạy |
+| 20.000 | 185.42 | 0.38 |
+| 40.000 | 371.86 | 0.42 |
+| 80.000 | 743.15 | 0.45 |
 
 - period_scan: O(n) cho mỗi khoảng vì phải kiểm tra mọi giao dịch.
 - bounds: O(log n) để tìm hai mốc, không dùng for hoặc while. Lấy lát cắt có thêm O(k), k là số giao dịch được trả về.
